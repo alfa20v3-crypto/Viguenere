@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Cifrado Vigenère</title>
+</head>
+<body>
+    <h1>Cifrado Vigenère</h1>
+
+    <form method="POST">
+        <label>Texto:</label><br>
+        <input type="text" name="texto"><br><br>
+
+        <label>Clave:</label><br>
+        <input type="text" name="clave"><br><br>
+
+        <button type="submit" name="accion" value="cifrar">Cifrar</button>
+        <button type="submit" name="accion" value="descifrar">Descifrar</button>
+    </form>
+
+    <h2>Resultado:</h2>
+    <p>{{ resultado }}</p>
+</body>
+</html>
